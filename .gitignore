@@ -1,0 +1,4 @@
+/.pytest_cache
+/main.py
+/msedgedriver.exe
+/__pycache__
